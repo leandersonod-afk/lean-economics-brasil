@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030814"/>
+      <stop offset="100%" stop-color="#0b1f3a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="14" fill="url(#bg7)"/>
+  <g font-family="'Segoe UI', Roboto, sans-serif">
+    <text x="600" y="44" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">Lean Economics Brasil — Macro &amp; Regional Supply Chain Intelligence</text>
+    <text x="600" y="68" font-size="12" fill="#38bdf8" text-anchor="middle" letter-spacing="1.4">PUBLIC INDICATORS CONNECTOR (BCB • IBGE) • COST PRESSURE INDEX • SYNTHETIC OFFLINE DEMO</text>
+    <rect x="65" y="115" width="250" height="165" rx="12" fill="#0b1c33" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="190" y="150" font-size="14" font-weight="800" fill="#00e5ff" text-anchor="middle">Monetary &amp; FX</text>
+    <text x="190" y="185" font-size="12" fill="#e2e8f0" text-anchor="middle">SELIC • IPCA • PTAX</text>
+    <text x="190" y="212" font-size="11.5" fill="#94a3b8" text-anchor="middle">Public Central Bank API</text>
+    <text x="190" y="248" font-size="11" fill="#34d399" text-anchor="middle">Zero API Keys Required</text>
+
+    <rect x="340" y="115" width="250" height="165" rx="12" fill="#0b1c33" stroke="#38bdf8" stroke-width="1.4"/>
+    <text x="465" y="150" font-size="14" font-weight="800" fill="#00e5ff" text-anchor="middle">Regional Activity</text>
+    <text x="465" y="185" font-size="12" fill="#e2e8f0" text-anchor="middle">GDP • Retail • Labor</text>
+    <text x="465" y="212" font-size="11.5" fill="#94a3b8" text-anchor="middle">Northeast Benchmark</text>
+    <text x="465" y="248" font-size="11" fill="#34d399" text-anchor="middle">Public Statistics Schema</text>
+
+    <rect x="615" y="115" width="250" height="165" rx="12" fill="#0b1c33" stroke="#f59e0b" stroke-width="1.4"/>
+    <text x="740" y="150" font-size="14" font-weight="800" fill="#fbbf24" text-anchor="middle">Supply Cost Index</text>
+    <text x="740" y="185" font-size="12" fill="#e2e8f0" text-anchor="middle">FX + Inflation + Freight</text>
+    <text x="740" y="212" font-size="11.5" fill="#94a3b8" text-anchor="middle">Procurement Risk Score</text>
+    <text x="740" y="248" font-size="11" fill="#fbbf24" text-anchor="middle">Scenario Sensitivity</text>
+
+    <rect x="890" y="115" width="250" height="165" rx="12" fill="#0b1c33" stroke="#10b981" stroke-width="1.4"/>
+    <text x="1015" y="150" font-size="14" font-weight="800" fill="#34d399" text-anchor="middle">Executive Brief</text>
+    <text x="1015" y="185" font-size="12" fill="#e2e8f0" text-anchor="middle">3 / 6 / 12-Month Outlook</text>
+    <text x="1015" y="212" font-size="11.5" fill="#94a3b8" text-anchor="middle">Deterministic Report</text>
+    <text x="1015" y="248" font-size="11" fill="#34d399" text-anchor="middle">100% Auditable Pipeline</text>
+
+    <text x="600" y="362" font-size="11.5" fill="#94a3b8" text-anchor="middle">Lean Economics Brasil — Public Data Architecture &amp; Synthetic Offline Demonstration</text>
+  </g>
+</svg>
